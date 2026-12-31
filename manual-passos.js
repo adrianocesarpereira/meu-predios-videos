@@ -329,4 +329,49 @@ export const PASSOS = {
       "Veja a nota, leia os comentários e toque em Ligar.",
     ]],
   ],
+  funcionarios: [
+    [8, "Entrar no aplicativo", [
+      "Abra o Meu Prédios. Use o mesmo e-mail que o síndico cadastrou.",
+      "Escreva a sua senha e toque em Entrar.",
+    ]],
+    [17, "Conheça as suas telas", [
+      "A letra está pequena? Toque no A com o sinal de mais, lá em cima.",
+      "Pronto, ficou maior. Para voltar, toque de novo.",
+      "Embaixo ficam os botões principais. Em Mais, você encontra as outras telas.",
+    ]],
+    [33, "Bater o ponto", [
+      "Chegou para trabalhar? Em Ponto, toque em Registrar entrada.",
+      "Na hora de ir embora, toque em Registrar saída.",
+      "O horário fica guardado e não dá para mudar depois. Por isso, toque só na hora certa.",
+    ]],
+    [49, "As suas tarefas", [
+      "Se o síndico passou tarefas para você, elas aparecem em Tarefas.",
+      "Terminou? Toque em Marcar como feito e depois em Salvar.",
+    ]],
+    [59, "Ver a escala", [
+      "Toque em Mais e depois em Equipe e escala.",
+      "Toque em um dia para ver quem trabalha e em qual horário.",
+    ]],
+    [68, "Trocar de turno", [
+      "Precisa trocar o dia com um colega? Em Troca de turno, toque em Pedir troca.",
+      "Escolha o seu turno e o do colega. A troca só vale depois que o síndico aprovar.",
+    ]],
+    [81, "Passagem de plantão", [
+      "No fim do turno, abra Passagem de plantão e toque em Registrar passagem.",
+      "Escreva o que aconteceu e o que ficou para fazer.",
+      "Toque em Salvar. O colega que entra confirma que recebeu.",
+    ]],
+    [96, "Só para a zeladoria: chamados", [
+      "Agora, uma parte só para quem é da zeladoria. Em Chamados, estão os pedidos de conserto.",
+      "Toque em um chamado para ver o que aconteceu e onde é.",
+      "Quando o conserto acabar, toque em Resolvido.",
+    ]],
+    [111, "Só para a zeladoria: manutenção", [
+      "Em Manutenção, veja o que está para vencer, como o elevador e os extintores.",
+    ]],
+    [118, "Só para a zeladoria: água e gás", [
+      "Em Água e gás, tire a foto do medidor de cada apartamento.",
+      "Confira o número e toque em Salvar.",
+    ]],
+  ],
 };
